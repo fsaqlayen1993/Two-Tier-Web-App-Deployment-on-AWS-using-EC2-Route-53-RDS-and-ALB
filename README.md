@@ -1,1 +1,2 @@
 # Two-Tier-Web-App-Deployment-on-AWS-using-EC2-Route-53-RDS-and-ALB
+This project involves deploying a To-Do List web application using a two-tier architecture on AWS. The architecture is designed for scalability, high availability, security, and cost-effectiveness by leveraging EC2 instances for the application layer and Amazon RDS for the database layer, with an Application Load Balancer (ALB) to distribute traffic
